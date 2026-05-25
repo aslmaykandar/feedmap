@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "360015397481",
+    "project_id": "feedmapflutter",
+    "storage_bucket": "feedmapflutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:360015397481:android:62af2d032fe85bb55f18f8",
+        "android_client_info": {
+          "package_name": "com.example.feedmap_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCABtRTn6wkvmd9bkekvoSZ2wt-VhkiHAY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

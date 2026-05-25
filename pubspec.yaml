@@ -1,0 +1,46 @@
+name: feedmap_flutter
+description: "A new Flutter project for stray animal feeding points."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # 🔥 FIREBASE (Güncel versiyonlar)
+  firebase_core: ^3.11.0
+  cloud_firestore: ^5.6.0
+  firebase_auth: ^5.5.0
+
+  # 🗺️ HARİTA VE KONUM (Arkadaşının kodunda olanlar)
+  google_maps_flutter: ^2.10.0
+  geolocator: ^13.0.1
+  geocoding: ^3.0.0
+
+  # 📸 RESİM SEÇME
+  image_picker: ^1.2.2
+  intl: ^0.20.2
+  firebase_storage: ^12.4.10
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Lint versiyonunu uyumlu hale getirdik
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # 🎨 ASSETS (Eğer ikonları eklediysen burası açık kalsın)
+  assets:
+    - assets/pet_food.png
+    - assets/water.png
+    - assets/food_water.png
